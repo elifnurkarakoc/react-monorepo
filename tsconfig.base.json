@@ -16,6 +16,13 @@
     "skipLibCheck": true,
     "strict": true,
     "target": "es2022",
-    "customConditions": ["@react-monorepo/source"]
+    "customConditions": ["development"],
+    "baseUrl": ".",
+    "paths": {
+      "@react-monorepo/ui": ["libs/ui/src/index.ts"],
+      "@react-monorepo/ui/*": ["libs/ui/src/*"],
+      "@/components/ui/*": ["libs/ui/src/components/ui/*"],
+      "@/lib/*": ["libs/ui/src/lib/*"]
+    }
   }
 }

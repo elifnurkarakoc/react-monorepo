@@ -1,5 +1,9 @@
 {
   "name": "@react-monorepo/react-monorepo",
   "version": "0.0.1",
-  "private": true
+  "private": true,
+  "implicitDependencies": [
+    "ui"
+  ],
+  "sourceRoot": "libs/ui/src"
 }

@@ -1,3 +1,6 @@
+import '@react-monorepo/ui/styles/globals.css';
+// Bu satır yoksa stiller asla yüklenmez
+import './styles.css';
 import { StrictMode } from 'react';
 import { BrowserRouter } from 'react-router-dom';
 import * as ReactDOM from 'react-dom/client';
